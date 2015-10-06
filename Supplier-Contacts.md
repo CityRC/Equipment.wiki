@@ -1,11 +1,11 @@
 **Neaves Rowing Services**  
-http://www.neaves-rowing.com  
 01929 450018  
+http://www.neaves-rowing.com  
 _Most of the things, slides/wheels/seats/riggers_
 
-**Janousek / Stamplfi**  
-http://www.janousek.co.uk/  
+**Janousek / Stämplfi**  
 01932 353 421  
+http://www.janousek.co.uk/  
 _Specifically for things on the Stampflis or Janouseks (they are the same company). Though Neaves make a lot of their riggers so you can save money by going directly to Neaves._
 
 **WW Marine**  
