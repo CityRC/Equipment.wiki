@@ -22,3 +22,8 @@ _Rigger stuff for King come from Carl Douglas rather than Filippi._
 01628 666255  
 http://www.esrowingservices.co.uk  
 _Bits for Eton Rowing Shells or Sims Racing or Sims Evolution_
+
+## Untested  
+**Rowing Centre**  
+http://www.rowingcentre.co.uk/  
+_Cheap wheels_  
