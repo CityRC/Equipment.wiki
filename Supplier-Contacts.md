@@ -23,6 +23,11 @@ _Rigger stuff for King come from Carl Douglas rather than Filippi._
 http://www.esrowingservices.co.uk  
 _Bits for Eton Rowing Shells or Sims Racing or Sims Evolution_
 
+**Oarsport**  
+0115 981 8183  
+http://oarsport.co.uk/  
+_New blades and blade repairs (speak to Andrew). Also wiring and boat electronics._  
+
 ## Untested  
 **Rowing Centre**  
 http://www.rowingcentre.co.uk/  
