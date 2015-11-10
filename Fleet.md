@@ -35,7 +35,7 @@ Number|Type|Boat name
 [[CAM202]]|2-  |John Henry
 [[CAM005]]|2x/-|Eddie Legge
 [[CAM201]]|L2x |The Natural
- |1x|Brian
+[[CAM111]]|1x|Brian
  |1x|Hilary Tunnicliffe
 [[CAM102]]|1x  |Janet May Silk
 [[CAM101]]|1x  |Lightning
