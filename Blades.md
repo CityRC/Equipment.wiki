@@ -21,13 +21,6 @@ Blade|Length (cm)|Gearing (cm)
 Small blade|286|88
 Big blades|288|88
 
-### Standard Spans
-Boat|Span length (cm)
-----|-----------
-Quads|157-8
-Doubles|158-9
-Singles|159
-
 ## CCRC sculling blades
 Location|Number|Length (cm) |Gearing (cm)|Description
 --------|------|------|-------|-----------
