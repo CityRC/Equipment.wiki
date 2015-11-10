@@ -1,8 +1,8 @@
 # Sculling Blades  
 ### Rower blade configuration
-Rower build|Blade length|Inboard
+Rower build|Blade length (cm)|Inboard (cm)
 -----------|------------|-------
-Smaller|short blades 285|89
+Smaller|285|89
 Medium rowers|286-8|88-89
 Larger rowers|289|88-89
 
