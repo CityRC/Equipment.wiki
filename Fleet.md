@@ -21,7 +21,7 @@ Number|Type|Boat name
 [[CAM419]]|W4+ |Joanne and Caroline
 [[CAM008]]|W4+ |Claire Berryman
  |4+ |Olive
- |4x/-|"New Filippi"
+[[CAM420]]|4x/-|"New Filippi"
 [[CAM409]]|W4x/-|Liberty
 [[CAM001]]|4x/-|Benny Powell
 [[CAM404]]|4x+ |Ontario
