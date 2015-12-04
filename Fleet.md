@@ -10,37 +10,41 @@ Number|Type|Boat name
 [[CAM803]]|W8+|Cranch Lamble
 [[CAM800]]|W8+|Laurie Halifax
 [[CAM321]]|W8+|Redeham and Weep
+[[CAM018]]|W8+|Wholly Spirited (St Marys)
 
 
 ## Fours
 Number|Type|Boat name
 ------|----|---------
-[[CAM411]]|M4+ |Angels and Daemons
-[[CAM400]]|M4+ |Ralf
-[[CAM410]]|4+  |CJD
-[[CAM419]]|W4+ |Joanne and Caroline
-[[CAM008]]|W4+ |Claire Berryman
- |4+ |Olive
-[[CAM420]]|4x/-|"New Filippi"
-[[CAM409]]|W4x/-|Liberty
 [[CAM001]]|4x/-|Benny Powell
+[[CAM003]]|4+  |Olive
+[[CAM008]]|W4+ |Claire Berryman
+[[CAM400]]|M4+ |Ralf
 [[CAM404]]|4x+ |Ontario
+[[CAM409]]|W4x/-|Liberty
+[[CAM410]]|4+  |CJD
+[[CAM411]]|M4+ |Angels and Daemons
 [[CAM412]]|4x/-|Tony
+[[CAM414]]|-   |Creme d'Or
+[[CAM419]]|W4+ |Joanne and Caroline
+[[CAM420]]|4x/-|"New Filippi"
 
 ## Small Boats
 Number|Type|Boat name
 ------|----|---------
-[[CAM200]]|2x/-|Ultra
-[[CAM211]]|2x/-|Jess Upton
-[[CAM202]]|2-  |John Henry
 [[CAM005]]|2x/-|Eddie Legge
+[[CAM200]]|2x/-|Ultra
 [[CAM201]]|L2x |The Natural
+[[CAM202]]|2-  |John Henry
+[[CAM211]]|2x/-|Jess Upton
 [[CAM113]]|2x/-|"Green Stämpfli"
-[[CAM111]]|1x|Brian
- |1x|Hilary Tunnicliffe
-[[CAM102]]|1x  |Janet May Silk
-[[CAM101]]|1x  |Lightning
-[[CAM181]]|1x  |Jasmine Oriss
-[[CAM121]]|1x  |Lwt City Goat
- |1x  |Yellow Glynn Locke
 [[CAM009]]|1x  |Rupert
+[[CAM101]]|1x  |Lightning
+[[CAM102]]|1x  |Janet May Silk
+[[CAM111]]|1x  |Brian
+[[CAM121]]|1x  |Lwt City Goat
+[[CAM181]]|1x  |Jasmine Oriss
+[[CAM186]]|1x  |Hilary Tunnicliffe
+[[CAM205]]|1x  |Pindoulette
+ |1x  |Yellow Glynn Locke
+[[CAM074]]|Tub |CCRC Tub
