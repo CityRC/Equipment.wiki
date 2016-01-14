@@ -48,3 +48,9 @@ Number|Type|Boat name
 [[CAM205]]|1x  |Pindoulette
  |1x  |Yellow Glynn Locke
 [[CAM074]]|Tub |CCRC Tub
+
+## Private boats
+Number|Type|Boat name
+------|----|---------
+[[CAM187]]|1x  |Sarah Airey
+[[CAM711]]|1x  |"Neil"
