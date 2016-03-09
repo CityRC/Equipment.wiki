@@ -25,7 +25,7 @@ Number|Type|Boat name
 [[CAM410]]|4+  |CJD
 [[CAM411]]|M4+ |Angels and Daemons
 [[CAM412]]|4x/-|Tony
-[[CAM414]]|-   |Creme d'Or
+[[CAM414]]|-   |Creme d'Or (derigged)
 [[CAM419]]|W4+ |Joanne and Caroline
 [[CAM420]]|4x/-|"New Filippi"
 
