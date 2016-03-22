@@ -18,7 +18,7 @@ Number|Type|Boat name
 ------|----|---------
 [[CAM001]]|4x/-|Benny Powell
 [[CAM003]]|4+  |Olive
-[[CAM008]]|W4+ |Claire Berryman
+[[CAM008]]|W4x/+ |Claire Berryman
 [[CAM400]]|M4+ |Ralf
 [[CAM404]]|4x+ |Ontario
 [[CAM409]]|W4x/-|Liberty
