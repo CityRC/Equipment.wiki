@@ -46,7 +46,7 @@ Number|Type|Boat name
 [[CAM181]]|1x  |Jasmine Oriss
 [[CAM186]]|1x  |Hilary Tunnicliffe
 [[CAM205]]|1x  |Pindoulette
-[[CAM711]]|1x  |"Yellow Glynn Locke"
+[[CAM131]]|1x  |"Yellow Glynn Locke"
 [[CAM074]]|Tub |CCRC Tub
 
 ## Private boats
