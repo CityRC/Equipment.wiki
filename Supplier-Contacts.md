@@ -28,7 +28,8 @@ _Bits for Eton Rowing Shells or Sims Racing or Sims Evolution_
 http://oarsport.co.uk/  
 _New blades and blade repairs (speak to Andrew). Also wiring and boat electronics._  
 
-## Untested  
-**Rowing Centre**  
-http://www.rowingcentre.co.uk/  
-_Cheap wheels_  
+**Westfield Fasteners**  
+01844 201133  
+enquiries@westfieldfasteners.co.uk  
+http://www.westfieldfasteners.co.uk/  
+_Bulk orders of nuts, bolts and washers_  
