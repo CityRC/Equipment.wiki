@@ -3,10 +3,11 @@
 ## Eights
 Number|Type|Boat name
 ------|----|---------
+[[CAM804]]|M8+|"New Filippi 8"
 [[CAM801]]|M8+|Tailwind
 [[CAM013]]|M8+|Doreen Halifax
 [[CAM012]]|M8+|Kieran West
-[[CAM011]]|M8+|King
+[[CAM011]]|M8+|King (retired)
 [[CAM803]]|W8+|Cranch Lamble
 [[CAM800]]|W8+|Laurie Halifax
 [[CAM321]]|W8+|Redeham and Weep
@@ -25,7 +26,7 @@ Number|Type|Boat name
 [[CAM410]]|4+  |CJD
 [[CAM411]]|M4+ |Angels and Daemons
 [[CAM412]]|4x/-|Tony
-[[CAM414]]|-   |Creme d'Or (derigged)
+[[CAM414]]|4x- |Creme d'Or
 [[CAM419]]|W4+ |Joanne and Caroline
 [[CAM420]]|4x/-|"New Filippi"
 
@@ -55,3 +56,4 @@ Number|Type|Boat name
 [[CAM187]]|1x  |Sarah Airey
 [[CAM117]]|1x  |Steve Wybourne
 [[CAM118]]|1x  |Ben Redman
+[[CAM119]]|1x  |Oliver Cruickshank
