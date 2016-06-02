@@ -3,12 +3,12 @@
 ## Eights
 Number|Type|Boat name
 ------|----|---------
-[[CAM804]]|M8+|"New Filippi 8"
+[[CAM803]]|M8+|"New Filippi 8"
 [[CAM801]]|M8+|Tailwind
 [[CAM013]]|M8+|Doreen Halifax
 [[CAM012]]|M8+|Kieran West
 [[CAM011]]|M8+|King (retired)
-[[CAM803]]|W8+|Cranch Lamble
+[[CAM802]]|W8+|Cranch Lamble
 [[CAM800]]|W8+|Laurie Halifax
 [[CAM321]]|W8+|Redeham and Weep
 [[CAM018]]|W8+|Wholly Spirited (St Marys)
