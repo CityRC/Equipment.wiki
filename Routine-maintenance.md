@@ -1,4 +1,3 @@
-# Introduction
 Boats are assigned one of three categories based on their condition, value and importance to the club. The category determines the minimum standards of care that should be applied to them.
 ## Gold Boats
 _Gold rated boats are the best, most valuable and/or the most important boats in the fleet. These should be treated with the maximal care and attention_
