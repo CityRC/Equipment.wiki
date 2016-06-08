@@ -18,6 +18,7 @@ _In addition to "After every outing"._
 * Ensure that the rigger top nuts are tight.
 * Ensure that all the nuts and bolts securing the riggers to the shell are tight.
 * Check that the bow ball is present and **firmly** secured. Tape does not firmly secure a bow ball.
+* Check that the shoes are firmly secured and tighten the screws if necessary.
 
 ## Silver Boats
 _The silver boat rating applies to general use and mid level boats. These boats should be well looked after and will normally be used often._
@@ -36,6 +37,7 @@ _The silver boat rating applies to general use and mid level boats. These boats 
 * Ensure that the rigger top nuts are tight.
 * Ensure that all the nuts and bolts securing the riggers to the shell are tight.
 * Check that the bow ball is present and **firmly** secured. Tape does not firmly secure a bow ball.
+* Check that the shoes are firmly secured and tighten the screws if necessary.
 
 ## Bronze Boats
 _Some older craft that have very little value to the club and are generally rarely used will receive a bronze rating. These require the lowest level of care in the club but are still maintained to a reasonable standard. These boats will not race off Cam._
