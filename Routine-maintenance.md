@@ -1,0 +1,45 @@
+# Introduction
+Boats are assigned one of three categories based on their condition, value and importance to the club. The category determines the minimum standards of care that should be applied to them.
+## Gold Boats
+_Gold rated boats are the best, most valuable and/or the most important boats in the fleet. These should be treated with the maximal care and attention_
+
+**During outings**
+* Treat the boat with your utmost respect.
+* Do not bring shoes in the boat, flip flops are permitted if you will be disembarking during the outing, for example, to carry it over the lock.
+* If the boat is not treated properly, you will have to use a silver boat in its place.
+
+**After every outing**
+* Clean the boat inside and out; the hull and decking should be spotless, the seat tracks should be wiped down and clean. 
+* During cleaning, check the boat for any damage including superficial or cosmetic damage to the shell should be reported as soon as possible.
+
+**First Weekend of Every Month**  
+_In addition to "After every outing"._
+* Check the heel restraints for all the shoes are in good condition, not frayed and provide 7cm of slack.
+* Check the seat tracks for wear and tear.
+* Ensure that the rigger top nuts are tight.
+* Ensure that all the nuts and bolts securing the riggers to the shell are tight.
+* Check that the bow ball is present and **firmly** secured. Tape does not firmly secure a bow ball.
+
+## Silver Boats
+_The silver boat rating applies to general use and mid level boats. These boats should be well looked after and will normally be used often._
+
+**During outings**
+* Treat the boat with respect.
+
+**After every outing**
+* Clean the boat the boat hull with sponges and/or cloth with soap. Rinse down with the hose.
+
+**First Weekend of Every Month**  
+* Clean the boat inside and out; the hull and decking should be spotless, the seat tracks should be wiped down and clean. 
+* During cleaning, check the boat for any damage including superficial or cosmetic damage to the shell should be reported as soon as possible.
+* Check the heel restraints for all the shoes are in good condition, not frayed and provide 7cm of slack.
+* Check the seat tracks for wear and tear.
+* Ensure that the rigger top nuts are tight.
+* Ensure that all the nuts and bolts securing the riggers to the shell are tight.
+* Check that the bow ball is present and **firmly** secured. Tape does not firmly secure a bow ball.
+
+## Bronze Boats
+_Some older craft that have very little value to the club and are generally rarely used will receive a bronze rating. These require the lowest level of care in the club but are still maintained to a reasonable standard. These boats will not race off Cam._
+
+**After every outing**
+* Clean the boat the boat hull with sponges and/or cloth with soap. Rinse down with the hose.
