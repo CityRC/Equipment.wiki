@@ -11,7 +11,7 @@ _Gold rated boats are the best, most valuable and/or the most important boats in
 * Clean the boat inside and out; the hull and decking should be spotless, the seat tracks should be wiped down and clean. 
 * During cleaning, check the boat for any damage including superficial or cosmetic damage to the shell should be reported as soon as possible.
 
-**First Weekend of Every Month**  
+**First weekend of every month**  
 _In addition to "After every outing"._
 * Check the heel restraints for all the shoes are in good condition, not frayed and provide 7cm of slack.
 * Check the seat tracks for wear and tear.
@@ -29,7 +29,7 @@ _The silver boat rating applies to general use and mid level boats. These boats 
 **After every outing**
 * Clean the boat the boat hull with sponges and/or cloth with soap. Rinse down with the hose.
 
-**First Weekend of Every Month**  
+**First weekend of every month**  
 * Clean the boat inside and out; the hull and decking should be spotless, the seat tracks should be wiped down and clean. 
 * During cleaning, check the boat for any damage including superficial or cosmetic damage to the shell should be reported as soon as possible.
 * Check the heel restraints for all the shoes are in good condition, not frayed and provide 7cm of slack.
