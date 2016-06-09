@@ -40,7 +40,7 @@ _The silver boat rating applies to general use and mid level boats. These boats 
 * Check that the shoes are firmly secured and tighten the screws if necessary.
 
 ## Bronze Boats
-_Some older craft that are coming to the end of lives and are generally rarely used will receive a bronze rating. These require the lowest level of care in the club but are still maintained to a reasonable standard. These boats will not race off Cam._
+_Some older craft that are coming to the end of their lives and are generally rarely used will receive a bronze rating. These require the lowest level of care in the club but are still maintained to a reasonable standard. These boats will not race off Cam._
 
 **After every outing**
 * Clean the boat the boat hull with sponges and/or cloth with soap. Rinse down with the hose.
