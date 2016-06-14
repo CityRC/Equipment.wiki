@@ -4,7 +4,7 @@ _Gold rated boats are the best, most valuable in the fleet. These should be trea
 
 **During outings**
 * Treat the boat with your utmost respect.
-* (except coxes) **Do not bring shoes in the boat**, flip flops are permitted only if you will be disembarking during the outing, for example, to carry it over a lock or to swap rowers.
+* `except coxes` **Do not bring shoes in the boat**, flip flops are permitted only if you will be disembarking during the outing, for example, to carry it over a lock or to swap rowers.
 * If the boat is not treated properly, it will be removed from service until it has been brought up to standard and a "monthly" maintenance has been performed.
 
 **After every outing**
@@ -26,7 +26,7 @@ _The silver boat rating applies to general use and mid level boats. These boats 
 
 **During outings**
 * Treat the boat with respect.
-* (except coxes) **Do not bring shoes in the boat**, flip flops are permitted only if you will be disembarking during the outing, for example, to carry it over a lock or to swap rowers.
+* `except coxes` **Do not bring shoes in the boat**, flip flops are permitted only if you will be disembarking during the outing, for example, to carry it over a lock or to swap rowers.
 * Where these boats are found in an unacceptable condition crews will be required to bring them up to standard.
 
 **After every outing**
