@@ -4,12 +4,12 @@ _Gold rated boats are the best, most valuable in the fleet. These should be trea
 
 **During outings**
 * Treat the boat with your utmost respect.
-* **Do not bring shoes in the boat**, flip flops are permitted only if you will be disembarking during the outing, for example, to carry it over the lock or to swap rowers.
-* If the boat is not treated properly, it will be removed from service until a monthly maintenance has been performed.
+* (except coxes) **Do not bring shoes in the boat**, flip flops are permitted only if you will be disembarking during the outing, for example, to carry it over a lock or to swap rowers.
+* If the boat is not treated properly, it will be removed from service until it has been brought up to standard and a "monthly" maintenance has been performed.
 
 **After every outing**
 * Clean the boat inside and out; the hull and decking should be spotless, the seat tracks should be wiped down and clean. 
-* During cleaning, check the boat for any damage including superficial or cosmetic damage to the shell should be reported as soon as possible.
+* During cleaning, check the boat for any damage including superficial or cosmetic damage to the shell and report it as soon as possible.
 
 **First weekend of every month**  
 _In addition to "After every outing"._
@@ -22,17 +22,19 @@ _In addition to "After every outing"._
 * Check the foot plate slides for excessive wear.
 
 ## Silver Boats
-_The silver boat rating applies to general use and mid level boats. These boats should be well looked after and will normally be used often._
+_The silver boat rating applies to general use and mid level boats. These boats should be well looked after and will normally be used often.._
 
 **During outings**
 * Treat the boat with respect.
+* (except coxes) **Do not bring shoes in the boat**, flip flops are permitted only if you will be disembarking during the outing, for example, to carry it over a lock or to swap rowers.
+* Where these boats are found in an unacceptable condition crews will be required to bring them up to standard.
 
 **After every outing**
 * Clean the boat the boat hull with sponges and/or cloth with soap. Rinse down with the hose.
 
 **First weekend of every month**  
-* Clean the boat inside and out; the hull and decking should be spotless, the seat tracks should be wiped down and clean. 
-* During cleaning, check the boat for any damage including superficial or cosmetic damage to the shell should be reported as soon as possible.
+* Clean the boat inside and out, the seat tracks should be wiped down and clean. 
+* During cleaning, check the boat for any damage and report it as soon as possible.
 * Check the heel restraints for all the shoes are in good condition, not frayed and provide 7cm of slack.
 * Check the seat tracks for wear and tear.
 * Ensure that the rigger top nuts are tight.
@@ -42,7 +44,7 @@ _The silver boat rating applies to general use and mid level boats. These boats 
 * Check the foot plate slides for excessive wear.
 
 ## Bronze Boats
-_Some older craft that are coming to the end of their lives and are generally rarely used will receive a bronze rating. These require the lowest level of care in the club but are still maintained to a reasonable standard. These boats will not race off Cam._
+_Bronze level boats are our entry level boats. These boats will not race off Cam._
 
 **After every outing**
 * Clean the boat the boat hull with sponges and/or cloth with soap. Rinse down with the hose.
