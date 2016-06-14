@@ -44,7 +44,14 @@ _The silver boat rating applies to general use and mid level boats. These boats 
 * Check the foot plate slides for excessive wear.
 
 ## Bronze Boats
-_Bronze level boats are our entry level boats. These boats will not race off Cam._
+_Bronze level boats are our entry level boats. These boats will not usually race off Cam._
 
 **After every outing**
 * Clean the boat the boat hull with sponges and/or cloth with soap. Rinse down with the hose.
+
+**First weekend of every month**  
+* Clean the boat inside and out, the seat tracks should be wiped down and clean.
+* Check the heel restraints for all the shoes are in good condition, not frayed and provide 7cm of slack.
+* Ensure that the rigger top nuts are tight.
+* Check that the bow ball is present and **firmly** secured. Tape does not firmly secure a bow ball.
+* Check that the shoes are firmly secured and tighten the screws if necessary.
