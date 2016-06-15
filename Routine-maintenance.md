@@ -4,7 +4,7 @@ _Gold rated boats are the best, most valuable in the fleet. These should be trea
 
 **During outings**
 * Treat the boat with your utmost respect.
-* Unless you are coxing or you will be disembarking during the outing, **do not bring shoes in the boat**, if you will be disembarking, e.g. to carry the boat over a lock, flip-flops should be used wherever possible.
+* Unless you are coxing, **do not bring shoes in the boat**, flip flops are permitted only if you will be disembarking during the outing, for example, to carry it over a lock or to swap rowers.
 * If the boat is not treated properly, it will be removed from service until it has been brought up to standard and a "monthly" maintenance has been performed.
 
 **After every outing**
