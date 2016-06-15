@@ -26,7 +26,7 @@ _The silver boat rating applies to general use and mid level boats. These boats 
 
 **During outings**
 * Treat the boat with respect.
-* Unless you are coxing or you will be disembarking during the outing, **do not bring shoes in the boat**, if you will be disembarking, e.g. to carry the boat over a lock, flip-flops should be used wherever possible.
+* Unless you are coxing or you will be disembarking during the outing, **do not bring shoes in the boat**, if you will be disembarking, e.g. to carry the boat over a lock, flip-flops or sandals instead of shoes should be used wherever possible.
 * Where these boats are found in an unacceptable condition crews will be required to bring them up to standard.
 
 **After every outing**
