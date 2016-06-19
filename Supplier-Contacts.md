@@ -33,3 +33,8 @@ _New blades and blade repairs (speak to Andrew). Also wiring and boat electronic
 enquiries@westfieldfasteners.co.uk  
 http://www.westfieldfasteners.co.uk/  
 _Bulk orders of nuts, bolts and washers_  
+
+**Rowing Centre**  		
+01844 201133  
+http://www.rowingcentre.co.uk/  
+_Cheap but don't use their wheels_  
