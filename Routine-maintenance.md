@@ -30,7 +30,7 @@ _The silver boat rating applies to general use and mid level boats. These boats 
 * Where these boats are found in an unacceptable condition crews will be required to bring them up to standard.
 
 **After every outing**
-* Clean the boat the boat hull with sponges and/or cloth with soap. Rinse down with the hose.
+* Clean the boat the boat inside and out with sponges and/or cloth with soap. Rinse down with the hose.
 
 **First weekend of every month**  
 * Clean the boat inside and out, the seat tracks should be wiped down and clean. 
@@ -47,7 +47,9 @@ _The silver boat rating applies to general use and mid level boats. These boats 
 _Bronze level boats are our entry level boats. These boats will not usually race off Cam._
 
 **After every outing**
+* Treat the boat with respect.
 * Clean the boat the boat hull with sponges and/or cloth with soap. Rinse down with the hose.
+* Avoid taking shoes in the boat.
 
 **First weekend of every month**  
 * Clean the boat inside and out, the seat tracks should be wiped down and clean.
