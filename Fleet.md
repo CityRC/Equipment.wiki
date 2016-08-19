@@ -59,10 +59,10 @@ Number|Type|Status|Boat name
 ## Private boats
 Number|Type|Boat name
 ------|----|---------
-[[CAM100]]|1x  |Dave Lewsey (also CC784)
-[[CAM101]]|1x  |Sam Lewsey (not used)
-[[CAM102]]|2x  |Dave Lewsey
-[[CAM187]]|1x  |Sarah Airey
-[[CAM117]]|1x  |Steve Wybourne
-[[CAM118]]|1x  |Ben Redman
-[[CAM119]]|1x  |Oliver Cruickshank
+CAM100|1x  |Dave Lewsey (also CC784)
+CAM101|1x  |Sam Lewsey (not used)
+CAM102|2x  |Dave Lewsey
+CAM187|1x  |Sarah Airey
+CAM117|1x  |Steve Wybourne
+CAM118|1x  |Ben Redman
+CAM119|1x  |Oliver Cruickshank
