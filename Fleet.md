@@ -34,7 +34,7 @@ Number|Type|Status|Boat name
 [[CAM412]]|4x/-|![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Tony
 [[CAM414]]|4x- |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Creme d'Or
 [[CAM419]]|W4+ |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Joanne and Caroline
-[[CAM420]]|4x/-|![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|"New Filippi"
+[[CAM420]]|4x/-|![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|"Benjamin"
 
 ## Small Boats
 Number|Type|Status|Boat name
