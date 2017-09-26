@@ -45,7 +45,7 @@ Number|Type|Status|Boat name
 [[CAM201]]|L2x |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|The Natural
 [[CAM202]]|2-  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|John Henry
 [[CAM211]]|2x/-|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Jess Upton
-[[CAM113]]|2x/-|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|"Green Stämpfli"
+[[CAM113]]|2x/-|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Saint Aubree
 [[CAM009]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Rupert
 [[CAM101]]|1x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Lightning
 [[CAM102]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Janet May Silk
