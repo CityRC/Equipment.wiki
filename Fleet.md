@@ -27,7 +27,6 @@ Number|Type|Status|Boat name
 [[CAM003]]|4+  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Olive
 [[CAM008]]|W4x/+ |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Claire Berryman
 [[CAM400]]|M4+ |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Ralf
-[[CAM404]]|4x+ |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Ontario
 [[CAM409]]|W4x/-|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Liberty
 [[CAM410]]|4+  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|CJD
 [[CAM411]]|M4+ |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Angels and Daemons
@@ -68,3 +67,15 @@ CAM117|1x  |Steve Wybourne
 CAM118|1x  |Ben Redman
 CAM119|1x  |Oliver Cruickshank
 CAM122|1x  |Sean Dixon
+
+<details><summary><b>Retired boats</b></summary>
+  <p>
+
+Number|Type|Boat name      |Date      |Comments
+------|----|---------------|----------|--------
+CAM011|M8+ |King           |2016      |Donated to St. Radegund Boat Club
+CAM404|4x+ |Ontario        |2017      |Chopped up and burnt
+CAM414|4x- |Creme d'Or     |2017-10-01|Sold to a Turkish museum
+
+  </p>
+</details>
