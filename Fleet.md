@@ -9,15 +9,14 @@ Status|Status name
 ## Eights
 Number|Type|Status|Boat name
 ------|----|:----:|---------
-[[CAM803]]|M8+|![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|"New Filippi 8"
+[[CAM803]]|M8+|![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Mackers
 [[CAM801]]|M8+|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Tailwind
 [[CAM013]]|M8+|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Doreen Halifax
 [[CAM012]]|M8+|![Bronze](http://rawgit.com/CityRC/Equipment/master/Resources/Bronze.png)|Kieran West
-[[CAM011]]|M8+|![Bronze](http://rawgit.com/CityRC/Equipment/master/Resources/Bronze.png)|King (retired)
 [[CAM802]]|W8+|![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Cranch Lamble
 [[CAM800]]|W8+|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Laurie Halifax
 [[CAM321]]|W8+|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Redeham and Weep
-[[CAM018]]|W8+|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Wholly Spirited (St Marys)
+[[CAM018]]|W8+|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Wholly Spirited
 
 
 ## Fours
