@@ -66,7 +66,8 @@ CAM117|1x  |Steve Wybourne
 CAM118|1x  |Ben Redman
 CAM119|1x  |Oliver Cruickshank
 CAM122|1x  |Sean Dixon
-CAM020|1x  |Emily Mackley
+CAM020|1x  |Melissa Barratt
+CAM---|1x  |Emily Mackley
 
 <details><summary><b>Retired boats</b></summary>
   <p>
