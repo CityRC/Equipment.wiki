@@ -56,7 +56,7 @@ Number|Type|Status|Boat name
 [[CAM074]]|Tub |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|CCRC Tub
 
 ## Private boats
-Number|Type|Boat name
+Number|Type|Owner
 ------|----|---------
 CAM100|1x  |Dave Lewsey (aka CC784)
 CAM101|1x  |Sam Lewsey (not used)
