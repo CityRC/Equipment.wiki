@@ -30,7 +30,6 @@ Number|Type|Status|Boat name
 [[CAM410]]|4+  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|CJD
 [[CAM411]]|M4+ |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Angels and Daemons
 [[CAM412]]|4x/-|![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Tony
-[[CAM414]]|4x- |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Creme d'Or
 [[CAM419]]|W4+ |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Joanne and Caroline
 [[CAM420]]|4x/-|![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Benjamin
 [[CAM424]]|W4x/o+|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Maureen Greenwood
@@ -52,7 +51,6 @@ Number|Type|Status|Boat name
 [[CAM181]]|1x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Jasmine Oriss
 [[CAM186]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Hilary Tunnicliffe
 [[CAM205]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Pindoulette
-[[CAM131]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|"Yellow Glynn Locke"
 [[CAM074]]|Tub |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|CCRC Tub
 
 ## Private boats
@@ -72,11 +70,12 @@ CAM---|1x  |Emily Mackley
 <details><summary><b>Retired boats</b></summary>
   <p>
 
-Number|Type|Boat name      |Date      |Comments
-------|----|---------------|----------|--------
-CAM011|M8+ |King           |2016      |Donated to St. Radegund Boat Club
-CAM404|4x+ |Ontario        |2017      |Chopped up and burnt
-CAM414|4x- |Creme d'Or     |2017-10-01|Sold to a Turkish museum
+Number|Type|Boat name           |Date      |Comments
+------|----|--------------------|----------|--------
+CAM011|M8+ |King                |2016      |Donated to St. Radegund Boat Club
+CAM404|4x+ |Ontario             |2017      |Chopped up and burnt
+CAM414|4x- |Creme d'Or          |2017-10-01|Sold to a Turkish museum
+CAM131|1x  |"Yellow Glynn Locke"|2017-11-25|Novice Maggie eight T-boned it
 
   </p>
 </details>
