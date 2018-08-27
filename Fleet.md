@@ -15,8 +15,6 @@ Number|Type|Status|Boat name
 [[CAM012]]|M8+|![Bronze](http://rawgit.com/CityRC/Equipment/master/Resources/Bronze.png)|Kieran West
 [[CAM802]]|W8+|![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Cranch Lamble
 [[CAM800]]|W8+|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Laurie Halifax
-[[CAM321]]|W8+|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Redeham and Weep
-[[CAM018]]|W8+|![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Wholly Spirited
 
 
 ## Fours
@@ -50,7 +48,13 @@ Number|Type|Status|Boat name
 [[CAM121]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Lwt City Goat
 [[CAM181]]|1x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Jasmine Oriss
 [[CAM186]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Hilary Tunnicliffe
-[[CAM205]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Pindoulette
+[[CAM205]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)
+|Victorious Secret
+[[CAM195]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)
+|Salani 1x
+[[CAM---]]|1x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)
+|Salani 2x
+[[CAM---]]|2x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Pindoulette
 [[CAM074]]|Tub |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|CCRC Tub
 
 ## Private boats
