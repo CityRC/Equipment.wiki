@@ -48,13 +48,12 @@ Number|Type|Status|Boat name
 [[CAM121]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Lwt City Goat
 [[CAM181]]|1x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Jasmine Oriss
 [[CAM186]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Hilary Tunnicliffe
-[[CAM205]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)
-|Victorious Secret
 [[CAM195]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)
-|Salani 1x
+|Victorious Secret
 [[CAM---]]|1x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)
+|Salani 1x
+[[CAM---]]|2x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)
 |Salani 2x
-[[CAM---]]|2x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Pindoulette
 [[CAM074]]|Tub |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|CCRC Tub
 
 ## Private boats
@@ -81,5 +80,6 @@ CAM404|4x+ |Ontario             |2017      |Chopped up and burnt
 CAM414|4x- |Creme d'Or          |2017-10-01|Sold to a Turkish museum
 CAM131|1x  |"Yellow Glynn Locke"|2017-11-25|Novice Maggie eight T-boned it
 
+CAM205|1x | "Pindoulette"|April 2018| Damage to rigging deemed unfixable
   </p>
 </details>
