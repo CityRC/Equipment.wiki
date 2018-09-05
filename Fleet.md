@@ -48,12 +48,9 @@ Number|Type|Status|Boat name
 [[CAM121]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Lwt City Goat
 [[CAM181]]|1x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Jasmine Oriss
 [[CAM186]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Hilary Tunnicliffe
-[[CAM195]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)
-|Victorious Secret
-[[CAM---]]|1x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)
-|Salani 1x
-[[CAM---]]|2x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)
-|Salani 2x
+[[CAM195]]|1x  |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|Victorious Secret
+[[CAM---]]|1x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Salani 1x
+[[CAM---]]|2x  |![Gold](http://rawgit.com/CityRC/Equipment/master/Resources/Gold.png)|Salani 2x
 [[CAM074]]|Tub |![Silver](http://rawgit.com/CityRC/Equipment/master/Resources/Silver.png)|CCRC Tub
 
 ## Private boats
@@ -68,6 +65,7 @@ CAM118|1x  |Ben Redman
 CAM119|1x  |Oliver Cruickshank
 CAM122|1x  |Sean Dixon
 CAM020|1x  |Melissa Barratt
+CAM120|1x  |Phil Dickens (Le Bateau)
 CAM---|1x  |Emily Mackley
 
 <details><summary><b>Retired boats</b></summary>
