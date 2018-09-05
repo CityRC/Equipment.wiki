@@ -77,7 +77,8 @@ CAM011|M8+ |King                |2016      |Donated to St. Radegund Boat Club
 CAM404|4x+ |Ontario             |2017      |Chopped up and burnt
 CAM414|4x- |Creme d'Or          |2017-10-01|Sold to a Turkish museum
 CAM131|1x  |"Yellow Glynn Locke"|2017-11-25|Novice Maggie eight T-boned it
-
-CAM205|1x | "Pindoulette"|April 2018| Damage to rigging deemed unfixable
+CAM205|1x  | "Pindoulette"      |April 2018| Damage to rigging deemed unfixable
+CAM321|W8+ |Redeham and Weep    |TBC       |Sold to Surbiton High School Boat Club
+CAM018|W8+ |Wholly Spirited     |TBC       |Sold to Surbiton High School Boat Club
   </p>
 </details>
